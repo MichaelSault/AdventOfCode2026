@@ -49,7 +49,7 @@ for (let m in IDs) {
     //console.log ('first', first, 'second', second, 'third', third);
 }
 console.log("Three Most Common Parts:", Number(first[0]), Number(second[0]), Number(third[0]));
-console.log("Part A Solution:", Number(first[0])*Number(second[0])*Number(third[0]));
+console.log("Part 1 Solution:", Number(first[0])*Number(second[0])*Number(third[0]));
 
 
 //Part B involves finding the three smallest elements
@@ -74,4 +74,4 @@ for (let m in IDs) {
 }
 
 console.log("Three Least Common Parts:", Number(last[0]), Number(secondLast[0]), Number(thirdLast[0]));
-console.log("Part B Solution:", Number(last[0])*Number(secondLast[0])*Number(thirdLast[0]));
+console.log("Part 2 Solution:", Number(last[0])*Number(secondLast[0])*Number(thirdLast[0]));

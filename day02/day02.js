@@ -31,7 +31,7 @@ function traversePath(path) {
 }
 
 let partA = traversePath(input);
-console.log('Part A Solution:', partA);
+console.log('Part 1 Solution:', partA);
 
 //creates a new sorted array
 function sortPath(path) {
@@ -65,4 +65,4 @@ function sortPath(path) {
 let sortedPath = sortPath(input);
 let partB = traversePath(sortedPath);
 
-console.log('Part B Solution:', partB);
+console.log('Part 2 Solution:', partB);
