@@ -8,6 +8,7 @@ const input = readFileSync(
 const inputLines = input.split(/\r?\n/);
 const connections = new Map();
 
+
 function mapAdjacent(nodes) {
     for (let line of inputLines) {
         let [node, neighbours] = line.split('-');
@@ -50,15 +51,14 @@ function trimOutterLayer() {
     console.log(connections);
 }
 
-function Part1 () {
+function part1 () {
     mapAdjacent(inputLines);
 
     while (connections.size > 1) {
         trimOutterLayer();
     }
-    console.log("The center node is", connections.keys().next().value)
+    console.log("Part 1 - The center node is", connections.keys().next().value)
 }
 
 
-Part1();
-console.log(connections);
+part1();
