@@ -75,7 +75,7 @@ function findCords(lightID, distancesA, distancesB, width) {
     return [x,y]
 }
 
-function turnGrid(a, b, c, target) {
+function rotateGrid(a, b, c, target) {
     const orientations = [
         ([x, y]) => [x, y],
         ([x, y]) => [-x, y],
